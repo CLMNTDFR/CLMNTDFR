@@ -1,9 +1,9 @@
 ## ACADEMIC BACKGROUND:
 [<img align="left" height="94px" width="94px" alt="Holberton School" src="https://blog.holbertonschool.com/wp-content/uploads/2019/04/instagram_feed180.jpg"/>](https://www.holbertonschool.fr/)
-**SOFTWARE ENGINEERING ─ FUNDAMENTALS** \
-[**Holberton School**](https://www.holbertonschool.fr/) • IN PROGRESS \
+**SOFTWARE ENGINEERING** \
+[**Holberton School**](https://www.holbertonschool.fr/)
 <br><br><br>
-**Programming Languages:** `BASH` • `C` • `PYTHON` • `DJANGO` • `PHP` •  `JAVASCRIPT` <br><br>
+**Programming Languages:** `BASH` • `C` • `PYTHON` • `DJANGO` •  `JAVASCRIPT` <br><br>
 **Web Development:** `HTML5` • `CSS3` • `REACT.JS` • `NODE.JS` • `EXPRESS.JS` • `BOOTSTRAP` <br><br>
 **Databases:** `MYSQL` • `SQL` • `MONGODB` <br><br>
 **DevOps & Tools:** `GIT` • `SSH/SSL` •  `DOCKER` <br><br>
